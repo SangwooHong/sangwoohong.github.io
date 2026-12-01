@@ -47,7 +47,7 @@ export const people = {
       image: "/assets/img/people/jaehyuk-yu.png"
     },
     {
-      name: "Mun JinHyug | 문진혁",
+      name: "Mun JinHyug",
       role: "Incoming Master's Student",
       interests: "Quantum Machine Learning",
       currentResearchIds: ["qng-accelerated-quantum-optimization"],
