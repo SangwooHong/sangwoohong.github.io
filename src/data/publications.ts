@@ -63,7 +63,8 @@ export const publications: Publication[] = [
     links: {
       paper: "https://arxiv.org/abs/2610.01723"
     },
-    summary: "Introduces a training-free cross-attention intervention that reinforces text conditioning to reduce training-image reproduction while preserving prompt alignment."
+    summary: "Introduces a training-free cross-attention intervention that reinforces text conditioning to reduce training-image reproduction while preserving prompt alignment.",
+    featured: true
   },
   {
     id: "continual-data-unlearning",
@@ -95,8 +96,7 @@ export const publications: Publication[] = [
       paper: "https://arxiv.org/abs/2609.25166"
     },
     summary: "Studies sequential reappearance in diffusion data-point unlearning and how deleted instances can remain forgotten across repeated unlearning requests.",
-    note: "Preprint",
-    featured: true
+    note: "Preprint"
   },
   {
     id: "mechanistic-circuit-controllable-data-generation",
