@@ -13,6 +13,13 @@ import { featuredPublications } from "../data/publications";
 <BaseLayout>
   <Hero />
 
+  <section class="section">
+    <div class="container narrow">
+      <SectionTitle eyebrow="Latest News" title="Recent Updates" />
+      <NewsList limit={5} />
+    </div>
+  </section>
+
   <section class="section muted">
     <div class="container">
       <SectionTitle eyebrow="Featured Publications" title="주요 연구 성과" />
@@ -32,13 +39,6 @@ import { featuredPublications } from "../data/publications";
           <CurrentResearchCard item={item} variant="home" />
         ))}
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container narrow">
-      <SectionTitle eyebrow="Latest News" title="Recent Updates" />
-      <NewsList limit={5} />
     </div>
   </section>
 
