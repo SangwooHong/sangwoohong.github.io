@@ -54,17 +54,16 @@ export const publications: Publication[] = [
     id: "rethinking-memorization-mitigation",
     title: "Rethinking Memorization Mitigation in Diffusion Models: Reinforcing Text Conditioning",
     authors: "Hyungjun Joo, Sehwan Kim, Hyeonggeun Han, Sangwoo Hong, Jungwoo Lee",
-    venue: "arXiv preprint",
-    year: 2026,
+    venue: "15th International Conference on Learning Representations",
+    year: 2027,
     layer: "Foundation Models",
     algorithmTags: ["Privacy"],
-    venueShort: "arXiv",
+    venueShort: "ICLR",
     image: "/assets/img/publications/rethinking-memorization-mitigation.png",
     links: {
       paper: "https://arxiv.org/abs/2610.01723"
     },
-    summary: "Introduces a training-free cross-attention intervention that reinforces text conditioning to reduce training-image reproduction while preserving prompt alignment.",
-    note: "Preprint"
+    summary: "Introduces a training-free cross-attention intervention that reinforces text conditioning to reduce training-image reproduction while preserving prompt alignment."
   },
   {
     id: "continual-data-unlearning",

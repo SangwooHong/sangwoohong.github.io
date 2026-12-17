@@ -5,6 +5,10 @@ export interface NewsItem {
 
 export const news: NewsItem[] = [
   {
+    date: "2026-12",
+    text: "Our paper, Rethinking Memorization Mitigation in Diffusion Models: Reinforcing Text Conditioning, has been accepted to ICLR 2027."
+  },
+  {
     date: "2026-11",
     text: "Prof. Hong will serve as an Area Chair for ICML 2027."
   },
