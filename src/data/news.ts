@@ -6,6 +6,10 @@ export interface NewsItem {
 export const news: NewsItem[] = [
   {
     date: "2026-12",
+    text: "Our research server is now equipped with **seven NVIDIA RTX PRO 6000 GPUs**."
+  },
+  {
+    date: "2026-12",
     text: "Our paper, Rethinking Memorization Mitigation in Diffusion Models: Reinforcing Text Conditioning, has been accepted to **ICLR 2027**."
   },
   {
