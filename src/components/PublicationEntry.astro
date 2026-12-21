@@ -16,7 +16,14 @@ const publication = Astro.props.publication;
       {publication.algorithmTags?.map((tag) => <span>{tag}</span>)}
     </div>
     <h3>{publication.title}</h3>
-    <p class="authors">{publication.authors}</p>
+    <p class="authors">{publication.authors.split(", ").map((author, index) => (
+      <>
+        {index > 0 && ", "}
+        {author === publication.correspondingAuthor
+          ? <strong>{author}<sup title="Corresponding author">†</sup></strong>
+          : author}
+      </>
+    ))}</p>
     <p>{publication.venue}, {publication.year}</p>
     {publication.summary && <p class="publication-summary">{publication.summary}</p>}
     <div class="entry-links">

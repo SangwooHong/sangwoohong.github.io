@@ -15,6 +15,7 @@ export interface Publication {
   id: string;
   title: string;
   authors: string;
+  correspondingAuthor?: string;
   venue: string;
   year: number;
   layer: ResearchLayer;
@@ -37,6 +38,7 @@ export const publications: Publication[] = [
     id: "claim-admission-visual-hallucination",
     title: "From Token Correction to Claim Admission: Training-Free Hallucination Mitigation for Large Vision-Language Models",
     authors: "Hyeonggeun Han, Taehyun Cho, Sangwoo Hong",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "arXiv preprint",
     year: 2026,
     layer: "Foundation Models",
@@ -54,6 +56,7 @@ export const publications: Publication[] = [
     id: "rethinking-memorization-mitigation",
     title: "Rethinking Memorization Mitigation in Diffusion Models: Reinforcing Text Conditioning",
     authors: "Hyungjun Joo, Sehwan Kim, Hyeonggeun Han, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "15th International Conference on Learning Representations",
     year: 2027,
     layer: "Foundation Models",
@@ -70,6 +73,7 @@ export const publications: Publication[] = [
     id: "continual-data-unlearning",
     title: "Continual Data Unlearning in Diffusion Models via Transition-based Regularization",
     authors: "Sunbeom Jeong, Sehwan Kim, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "arXiv preprint",
     year: 2026,
     layer: "Foundation Models",
@@ -86,6 +90,7 @@ export const publications: Publication[] = [
     id: "mitigating-sequential-reappearance",
     title: "Mitigating Sequential Reappearance in Diffusion Data-Point Unlearning",
     authors: "Donghyun Kim, Taehyuk Lee, Jinyeong Kim, Youngmin Oh, Dohyeong Kim, Jaehyuk Ryu, Sangwoo Hong",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "arXiv preprint",
     year: 2026,
     layer: "Foundation Models",
@@ -102,6 +107,7 @@ export const publications: Publication[] = [
     id: "mechanistic-circuit-controllable-data-generation",
     title: "Mechanistic Circuit Identification for Controllable Data Generation",
     authors: "Nakyung Lee, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "The Fortieth Annual Conference on Neural Information Processing Systems",
     year: 2026,
     layer: "Foundation Models",
@@ -134,6 +140,7 @@ export const publications: Publication[] = [
     id: "geometry-preserving-robust-neural-reconstruction",
     title: "Geometry-Preserving Robust Neural Reconstruction via Statistical Reweighting",
     authors: "Jiyoon Shin, Sangwoo Hong",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "British Machine Vision Conference",
     year: 2026,
     layer: "Physical World",
@@ -160,6 +167,7 @@ export const publications: Publication[] = [
     id: "efficient-process-reward-modeling",
     title: "Efficient Process Reward Modeling via Contrastive Mutual Information",
     authors: "Nakyung Lee, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "The 64th Annual Meeting of the Association for Computational Linguistics (Main paper)",
     year: 2026,
     layer: "Foundation Models",
@@ -189,7 +197,8 @@ export const publications: Publication[] = [
   {
     id: "beyond-prompts-diffusion-communication",
     title: "Beyond Prompts: Preserving Semantics in Diffusion-based Communication",
-    authors: "Wonjung Kim, Nakyung Lee, Sangwoo Hong*, Jungwoo Lee",
+    authors: "Wonjung Kim, Nakyung Lee, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "IEEE Wireless Communications Letters",
     year: 2026,
     layer: "Foundation Models",
@@ -203,6 +212,7 @@ export const publications: Publication[] = [
     id: "mvp-lam",
     title: "MVP-LAM: Learning Action-Centric Latent Action via Cross-Viewpoint Reconstruction",
     authors: "Jung Min Lee, Dohyeok Lee, Seokhun Ju, Taehyun Cho, Jin Woo Koo, Li Zhao, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "Proceedings of the 43rd International Conference on Machine Learning",
     year: 2026,
     layer: "Physical World",
@@ -220,6 +230,7 @@ export const publications: Publication[] = [
     id: "adaptive-sampling-dataset-distillation",
     title: "An Adaptive Sampling Framework for Diffusion-based Dataset Distillation with High Fidelity and Diversity",
     authors: "Sunbeom Jeong, Sehwan Kim, Hyeonggeun Han, Hyungjun Joo, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "40th Annual AAAI Conference on Artificial Intelligence",
     year: 2026,
     layer: "Foundation Models",
@@ -236,6 +247,7 @@ export const publications: Publication[] = [
     id: "operator-aware-shadow-importance-sampling",
     title: "Operator-aware shadow importance sampling for accurate fidelity estimation",
     authors: "Hyunho Cha, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "Physical Review A",
     year: 2026,
     layer: "Reliable Computing",
@@ -250,6 +262,7 @@ export const publications: Publication[] = [
     id: "adjusting-initial-noise-memorization",
     title: "Adjusting Initial Noise to Mitigate Memorization in Text-to-Image Diffusion Models",
     authors: "Hyeonggeun Han*, Sehwan Kim*, Hyungjun Joo, Sangwoo Hong, Jungwoo Lee",
+    correspondingAuthor: "Sangwoo Hong",
     venue: "The Thirty-ninth Annual Conference on Neural Information Processing Systems",
     year: 2025,
     layer: "Foundation Models",

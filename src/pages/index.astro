@@ -22,7 +22,7 @@ import { featuredPublications } from "../data/publications";
 
   <section class="section muted">
     <div class="container">
-      <SectionTitle eyebrow="Featured Publications" title="주요 연구 성과" />
+      <SectionTitle eyebrow="Featured Publications" title="주요 연구 성과" description="† Corresponding author" />
       <div class="feature-grid">
         {featuredPublications.slice(0, 3).map((publication) => (
           <PublicationEntry publication={publication} />
