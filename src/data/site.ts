@@ -22,7 +22,7 @@ export const navItems = [
   { label: "Publications", href: "/publications/" },
   { label: "People", href: "/people/" },
   { label: "Projects", href: "/projects/" },
-  { label: "Facilities and Resources", shortLabel: "Resources", href: "/facilities/" },
+  { label: "Resources", href: "/facilities/" },
   { label: "Join", href: "/join/" },
   { label: "About", href: "/about/" }
 ];
