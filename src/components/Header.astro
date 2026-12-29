@@ -1,11 +1,12 @@
 ---
 import { navItems } from "../data/site";
 const currentPath = Astro.url.pathname;
+const activeSection = currentPath === "/about/" ? "/people/" : currentPath;
 ---
 
 <header class="site-header" data-site-header>
   <div class="container header-inner">
-    <a class="brand" href="/" aria-label="TML home">
+    <a class="brand" href="/" aria-label="TML home" aria-current={currentPath === "/" ? "page" : undefined}>
       <img class="brand-logo" src="/assets/img/brand/Large_Logo.png" alt="Trustworthy Machine Learning Lab, Konkuk University" />
     </a>
 
@@ -22,7 +23,11 @@ const currentPath = Astro.url.pathname;
 
     <nav class="nav" id="primary-navigation" aria-label="Primary navigation" data-nav data-open="false">
       {navItems.map((item) => (
-        <a class:list={[{ active: currentPath === item.href }, "nav-link"]} href={item.href}>{item.label}</a>
+        <a
+          class:list={[{ active: activeSection === item.href }, "nav-link"]}
+          href={item.href}
+          aria-current={currentPath === item.href ? "page" : undefined}
+        >{item.label}</a>
       ))}
     </nav>
   </div>

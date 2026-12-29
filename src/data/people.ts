@@ -2,6 +2,7 @@ export const people = {
   pi: [
     {
       name: "Sangwoo Hong",
+      profile: "/about/",
       role: "Principal Investigator / Assistant Professor",
       affiliation: "Department of Computer Science and Engineering, Konkuk University",
       interests: "Reliable and trustworthy AI spanning computing systems, foundation models, and real-world applications.",

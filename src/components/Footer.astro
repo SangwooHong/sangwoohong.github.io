@@ -1,5 +1,5 @@
 ---
-import { navItems, site } from "../data/site";
+import { footerNavItems, site } from "../data/site";
 const year = new Date().getFullYear();
 ---
 
@@ -13,7 +13,7 @@ const year = new Date().getFullYear();
     <div>
       <h2>Navigate</h2>
       <div class="footer-links">
-        {navItems.map((item) => <a href={item.href}>{item.label}</a>)}
+        {footerNavItems.map((item) => <a href={item.href}>{item.label}</a>)}
       </div>
     </div>
     <div>

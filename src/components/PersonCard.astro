@@ -10,6 +10,7 @@ interface Props {
     currentResearchIds?: string[];
     email?: string;
     github?: string;
+    profile?: string;
     image?: string;
   };
 }
@@ -23,9 +24,19 @@ const displayResearchTitle = (item: CurrentResearch) => item.shortTitle ?? item.
 ---
 
 <article class="person-card">
-  {person.image ? <img src={person.image} alt={person.name + " portrait"} loading="lazy" /> : <div class="initials">{initials}</div>}
+  {person.profile && person.image ? (
+    <a href={person.profile} tabindex="-1" aria-label={person.name + " profile"}>
+      <img src={person.image} alt={person.name + " portrait"} loading="lazy" />
+    </a>
+  ) : person.image ? (
+    <img src={person.image} alt={person.name + " portrait"} loading="lazy" />
+  ) : <div class="initials">{initials}</div>}
   <div>
-    <h3>{person.name}</h3>
+    <h3>
+      {person.profile ? (
+        <a href={person.profile} aria-label={person.name + " profile"}>{person.name} <span aria-hidden="true">→</span></a>
+      ) : person.name}
+    </h3>
     <p class="role">{person.role}</p>
     {person.affiliation && <p>{person.affiliation}</p>}
     {person.interests && (

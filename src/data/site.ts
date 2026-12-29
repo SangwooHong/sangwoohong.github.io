@@ -17,12 +17,16 @@ export const site = {
 };
 
 export const navItems = [
-  { label: "Home", href: "/" },
   { label: "Research", href: "/research/" },
   { label: "Publications", href: "/publications/" },
   { label: "People", href: "/people/" },
   { label: "Projects", href: "/projects/" },
   { label: "Resources", href: "/facilities/" },
-  { label: "Join", href: "/join/" },
+  { label: "Join", href: "/join/" }
+];
+
+export const footerNavItems = [
+  { label: "Home", href: "/" },
+  ...navItems,
   { label: "About", href: "/about/" }
 ];
