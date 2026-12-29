@@ -1,7 +1,5 @@
 ---
-import SectionTitle from "./SectionTitle.astro";
-
-const platforms = [
+const robotics = [
   {
     name: "Yahboom ROSMASTER M1",
     details: ["1 Superior kit", "Jetson Orin Nano · ROS 2"],
@@ -17,7 +15,10 @@ const platforms = [
     alt: "SO-ARM101 leader and follower arms with a camera stand",
     credit: "BrainUs",
     source: "https://www.brainus.io/product_detail?PROD_CD=10011"
-  },
+  }
+];
+
+const computing = [
   {
     name: "NVIDIA RTX PRO 6000",
     details: ["7 GPUs in the lab server"],
@@ -34,45 +35,59 @@ const platforms = [
     credit: "Future GPU",
     source: "https://www.ahfuturegpu.com/product/b200-sxm-module-purchase"
   }
-].map(item => ({ ...item, src: `/assets/img/platforms/${item.image}.webp` }));
+];
+
+const groups = [
+  { title: "Computing Resources", items: computing },
+  { title: "Robotics Platforms", items: robotics }
+];
 ---
 
-<section id="research-platforms" class="section">
-  <div class="container">
-    <SectionTitle title="Research Platforms" />
-    <div class="platforms">
-      {platforms.map(item => (
-        <figure>
-          <a href={item.src} aria-label={`Enlarge ${item.name} image`}>
-            <img src={item.src} alt={item.alt} loading="lazy" />
-          </a>
-          <figcaption>
-            <h3>{item.name}</h3>
-            {item.details.map(line => <div>{line}</div>)}
-          </figcaption>
-        </figure>
-      ))}
-    </div>
-    <p class="credits">
-      Image sources
-      {platforms.map(item => <a href={item.source}>{item.credit}</a>)}
-    </p>
+<div class="container section">
+  <div class="groups">
+    {groups.map(group => (
+      <section>
+        <h2>{group.title}</h2>
+        <div class="platforms">
+          {group.items.map(item => {
+            const src = `/assets/img/platforms/${item.image}.webp`;
+            return (
+              <figure>
+                <a href={src} aria-label={`Enlarge ${item.name} image`}>
+                  <img src={src} alt={item.alt} />
+                </a>
+                <figcaption>
+                  <h3>{item.name}</h3>
+                  {item.details.map(line => <div>{line}</div>)}
+                </figcaption>
+              </figure>
+            );
+          })}
+        </div>
+      </section>
+    ))}
   </div>
-</section>
+  <p class="credits">
+    Image sources
+    {groups.flatMap(group => group.items).map(item => <a href={item.source}>{item.credit}</a>)}
+  </p>
+</div>
 
 <style>
-  #research-platforms {
-    scroll-margin-top: 80px;
-    border-top: 1px solid var(--line);
-  }
-
-  .platforms {
+  .groups, .platforms {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 28px 16px;
-    text-align: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
   }
 
+  h2 {
+    font-size: 1.45rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+  }
+
+  .platforms { gap: 28px 16px; text-align: center; }
   figure { margin: 0; }
   figure a { display: block; cursor: zoom-in; }
   img {
@@ -93,14 +108,14 @@ const platforms = [
     display: flex;
     flex-wrap: wrap;
     gap: 4px 12px;
-    margin: 32px 0 0;
+    margin: 48px 0 0;
     font-size: 0.8rem;
     color: var(--muted);
   }
   .credits a { text-decoration: underline; text-underline-offset: 3px; }
 
   @media (max-width: 960px) {
-    .platforms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .groups { grid-template-columns: 1fr; }
   }
   @media (max-width: 500px) {
     .platforms { grid-template-columns: 1fr; }

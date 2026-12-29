@@ -8,7 +8,7 @@ export const news: NewsItem[] = [
   {
     date: "2026-12",
     text: "TML has acquired a **ROSMASTER M1** mobile robot and **SO-ARM101** robotic arms for physical AI research.",
-    link: { href: "/research/#research-platforms", label: "View equipment" }
+    link: { href: "/facilities/", label: "View equipment" }
   },
   {
     date: "2026-12",

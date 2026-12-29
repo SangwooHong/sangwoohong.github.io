@@ -2,7 +2,6 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CurrentResearchCard from "../../components/CurrentResearchCard.astro";
 import ResearchStackFigure from "../../components/ResearchStackFigure.astro";
-import ResearchPlatforms from "../../components/ResearchPlatforms.astro";
 import RepresentativePaper from "../../components/RepresentativePaper.astro";
 import SectionTitle from "../../components/SectionTitle.astro";
 import { currentResearch, getCurrentResearchByAlgorithm } from "../../data/currentResearch";
@@ -139,7 +138,7 @@ const researchPageItems = currentResearch
           );
         })}
       </div>
+      <a class="news-more" id="research-platforms" href="/facilities/">Facilities and Resources →</a>
     </div>
   </section>
-  <ResearchPlatforms />
 </BaseLayout>
