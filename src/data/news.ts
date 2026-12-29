@@ -1,9 +1,15 @@
 export interface NewsItem {
   date: string;
   text: string;
+  link?: { href: string; label: string };
 }
 
 export const news: NewsItem[] = [
+  {
+    date: "2026-12",
+    text: "TML has acquired a **ROSMASTER M1** mobile robot and **SO-ARM101** robotic arms for physical AI research.",
+    link: { href: "/research/#research-platforms", label: "View equipment" }
+  },
   {
     date: "2026-12",
     text: "Our research server is now equipped with **seven NVIDIA RTX PRO 6000 GPUs**."

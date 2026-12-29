@@ -1,0 +1,109 @@
+---
+import SectionTitle from "./SectionTitle.astro";
+
+const platforms = [
+  {
+    name: "Yahboom ROSMASTER M1",
+    details: ["1 Superior kit", "Jetson Orin Nano · ROS 2"],
+    image: "rosmaster-m1",
+    alt: "ROSMASTER M1 mobile robot with a front camera and Mecanum wheels",
+    credit: "Yahboom",
+    source: "https://category.yahboom.net/products/rosmaster-m1"
+  },
+  {
+    name: "BrainUs SO-ARM101",
+    details: ["2 long-version full sets", "1 standard follower arm"],
+    image: "so-arm101",
+    alt: "SO-ARM101 leader and follower arms with a camera stand",
+    credit: "BrainUs",
+    source: "https://www.brainus.io/product_detail?PROD_CD=10011"
+  },
+  {
+    name: "NVIDIA RTX PRO 6000",
+    details: ["7 GPUs in the lab server"],
+    image: "rtx-pro-6000",
+    alt: "NVIDIA RTX PRO 6000 graphics card",
+    credit: "Telemart",
+    source: "https://telemart.ua/products/pny-nvidia-rtx-pro-6000-blackwell-server-edition-98304mb-tcsrtxpro6000se-pb/"
+  },
+  {
+    name: "NVIDIA B200",
+    details: ["8 GPUs (rented)"],
+    image: "b200",
+    alt: "NVIDIA B200 eight-GPU module",
+    credit: "Future GPU",
+    source: "https://www.ahfuturegpu.com/product/b200-sxm-module-purchase"
+  }
+].map(item => ({ ...item, src: `/assets/img/platforms/${item.image}.webp` }));
+---
+
+<section id="research-platforms" class="section">
+  <div class="container">
+    <SectionTitle title="Research Platforms" />
+    <div class="platforms">
+      {platforms.map(item => (
+        <figure>
+          <a href={item.src} aria-label={`Enlarge ${item.name} image`}>
+            <img src={item.src} alt={item.alt} loading="lazy" />
+          </a>
+          <figcaption>
+            <h3>{item.name}</h3>
+            {item.details.map(line => <div>{line}</div>)}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <p class="credits">
+      Image sources
+      {platforms.map(item => <a href={item.source}>{item.credit}</a>)}
+    </p>
+  </div>
+</section>
+
+<style>
+  #research-platforms {
+    scroll-margin-top: 80px;
+    border-top: 1px solid var(--line);
+  }
+
+  .platforms {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px 16px;
+    text-align: center;
+  }
+
+  figure { margin: 0; }
+  figure a { display: block; cursor: zoom-in; }
+  img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+  }
+
+  h3 {
+    margin: 12px 0 4px;
+    font-size: 1rem;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  figcaption { color: var(--muted); font-size: 0.93rem; }
+  .credits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin: 32px 0 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .credits a { text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 960px) {
+    .platforms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 500px) {
+    .platforms { grid-template-columns: 1fr; }
+    img { height: 144px; max-width: 240px; margin: auto; }
+  }
+</style>
