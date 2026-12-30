@@ -4,17 +4,13 @@ const robotics = [
     name: "ROSMASTER M1 Superior",
     details: ["1 mobile robot", "Jetson Orin Nano · ROS 2"],
     image: "rosmaster-m1",
-    alt: "ROSMASTER M1 mobile robot with a front camera and Mecanum wheels",
-    credit: "ROSMASTER M1",
-    source: "https://category.yahboom.net/products/rosmaster-m1"
+    alt: "ROSMASTER M1 mobile robot with a front camera and Mecanum wheels"
   },
   {
     name: "SO-ARM101",
     details: ["2 long-version full sets", "1 standard follower arm"],
     image: "so-arm101",
-    alt: "SO-ARM101 leader and follower arms with a camera stand",
-    credit: "SO-ARM101",
-    source: "https://www.brainus.io/product_detail?PROD_CD=10011"
+    alt: "SO-ARM101 leader and follower arms with a camera stand"
   }
 ];
 
@@ -23,17 +19,13 @@ const computing = [
     name: "NVIDIA RTX PRO 6000",
     details: ["7 GPUs in the lab server"],
     image: "rtx-pro-6000",
-    alt: "NVIDIA RTX PRO 6000 graphics card",
-    credit: "Telemart",
-    source: "https://telemart.ua/products/pny-nvidia-rtx-pro-6000-blackwell-server-edition-98304mb-tcsrtxpro6000se-pb/"
+    alt: "NVIDIA RTX PRO 6000 graphics card"
   },
   {
     name: "NVIDIA B200",
     details: ["8 GPUs (Project-Supported)"],
     image: "b200",
-    alt: "NVIDIA B200 eight-GPU module",
-    credit: "Future GPU",
-    source: "https://www.ahfuturegpu.com/product/b200-sxm-module-purchase"
+    alt: "NVIDIA B200 eight-GPU module"
   }
 ];
 
@@ -67,10 +59,6 @@ const groups = [
       </section>
     ))}
   </div>
-  <p class="credits">
-    Image sources
-    {groups.flatMap(group => group.items).map(item => <a href={item.source}>{item.credit}</a>)}
-  </p>
 </div>
 
 <style>
@@ -104,15 +92,6 @@ const groups = [
   }
 
   figcaption { color: var(--muted); font-size: 0.93rem; }
-  .credits {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 12px;
-    margin: 48px 0 0;
-    font-size: 0.8rem;
-    color: var(--muted);
-  }
-  .credits a { text-decoration: underline; text-underline-offset: 3px; }
 
   @media (max-width: 960px) {
     .groups { grid-template-columns: 1fr; }
